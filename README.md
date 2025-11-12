@@ -1,16 +1,74 @@
-# React + Vite
+# 🧑‍💻 Profiles App (Lab 1)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React + Vite + Bootstrap application that displays and manages user profiles.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Built with **Vite + React**
+- Styled using **React-Bootstrap**
+- **Dynamic profiles** rendered via components and `.map()`
+- **Like** button with state updates (`useState`)
+- **Add new profiles** with validation (no duplicates, required name)
+- **Automatic deployment** via **GitHub Actions → GitHub Pages**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧰 Dev Environment
+- Node.js 20  
+- Dev Container image: `mcr.microsoft.com/devcontainers/javascript-node:20`
+- `corepack enable` to use npm/yarn/pnpm reliably
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧩 Getting Started
+```bash
+npm install
+npm run dev
+# open http://localhost:5173
+
+🏗️ Build
+npm run build
+
+🌐 Deploy (GitHub Pages via Actions)
+
+Ensure base: '/profiles-app/' in vite.config.js
+
+Push to main — the CI workflow builds & deploys automatically.
+
+GitHub → Settings → Pages → Source = GitHub Actions
+
+Live URL: https://anirudh1125.github.io/profileapp/
+
+🧠 Concepts Used
+
+React components & props
+
+State management with useState
+
+Conditional rendering and form validation
+
+Bootstrap UI grid layout
+
+🏁 Status
+
+✅ Completed Parts 0 – 5 (Dev Container → Deployment → Interactivity)
+
+
+Save → Close → Commit & Push:
+```bash
+git add README.md
+git commit -m "Final: Added detailed README and polished submission"
+git push
+
+6.2 (Optional Enhancements for Extra Credit)
+
+If you’d like to explore more before submitting:
+
+🗑️ Delete profiles — add a “Remove” button to filter out a card.
+
+📝 Edit names inline using a small text input.
+
+🌙 Dark Mode toggle using Bootstrap theme variables.
+
+💾 Persist state using localStorage (to keep profiles after refresh).
